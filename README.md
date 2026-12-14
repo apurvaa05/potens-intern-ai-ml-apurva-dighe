@@ -1,4 +1,4 @@
-# Enterprise AI Knowledge Assistant
+#DocSense: Enterprise AI Knowledge Assistant
 
 This project was built as part of the Potens AI/ML Internship Assignment 2026. Instead of building a generic chatbot, I wanted to create something that felt closer to a real internal enterprise knowledge assistant — a system that can search across documents, answer questions with citations, support multilingual queries, and avoid hallucinating information when the answer is not present in the documents.
 
